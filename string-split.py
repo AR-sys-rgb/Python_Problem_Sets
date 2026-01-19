@@ -26,3 +26,15 @@ print(str3.split("#",-1))
 #another seperator after e before end quotes and returns the empty string to list
 str4 = "apple#banana#kiwi#orange"
 print((str4.split("apple#banana#kiwi#orange")))
+
+#3.split() with Exception handling
+
+def splitting(text,delimiter,splits):
+    try:
+        return text.split(delimiter,splits)
+    except AttributeError:
+        #.__name__ retreives the string version of the class name 'int'
+        return f"Error:object {type(text).__name__} has no attribute 'split'"
+print(splitting("apple#banana#kiwi#orange","#",3))
+print(splitting(12345,"#",3))
+print(splitting("","#",3))
