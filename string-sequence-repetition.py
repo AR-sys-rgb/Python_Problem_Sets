@@ -22,3 +22,17 @@ print(sequenceRepetition("swati computers!","2"))
 print(sequenceRepetition("swati computers!",2.0))
 print(sequenceRepetition(None,2))
 
+#4.mini project
+def bannerPrinting(text,symbol,repeat):
+    if not isinstance(text, str):
+        raise TypeError("text must be string")
+    if not isinstance(symbol, str):
+        raise TypeError("char must be string")
+    if not isinstance(repeat,int):
+        raise TypeError("repeat must be integer")
+    print(symbol * repeat)
+    print(text)
+    print(symbol * repeat)
+
+bannerPrinting("APPLICATION STARTED", "=", 20)
+bannerPrinting("Welcome", "=", 20)
