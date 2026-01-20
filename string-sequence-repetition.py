@@ -10,3 +10,15 @@ print(str2 * 0)
 #if n less than 0 python treates as repeat 0 times and returns empty sequence
 print(str2 * -2)
 
+#3.exception handling
+def sequenceRepetition(str,repetitor):
+    try:
+        print(str * repetitor)
+    except TypeError as e:
+        return f"Error: {e}"
+
+print(sequenceRepetition("swati computers!",2))
+print(sequenceRepetition("swati computers!","2"))
+print(sequenceRepetition("swati computers!",2.0))
+print(sequenceRepetition(None,2))
+
