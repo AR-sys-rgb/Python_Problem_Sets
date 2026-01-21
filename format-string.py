@@ -36,8 +36,34 @@ print(string8)
 # 3.Exception Handling
 def formattingString(name,age,height,address):
     try:
-        return "{n} {a} {h} {add}".format(n= name, a = age, h = hieght)
+        return "{n} {a} {h} {add}".format(n= name, a = age, h = height)
     except KeyError as e:
         return f"Error: {e}"
 print(formattingString("Abc", 21,5.9,"hsr Layout"))
 
+#4.Mini project1 item ownership formatter
+def formatString(itemOwner, item, place):
+    try:
+        return "{u} | {i} | {p}".format(u = itemOwner, p = place, i = item)
+    except KeyError as e:
+        return f"Missing placeholder key: {e}"
+print(formatString("swati", "computers", "Bangalore"))
+
+#4.Mini project2 item ownership formatter(alternate)
+def formstring(userData):
+    try:
+        return "{n}{co}{ci}".format(n = userData["name"],co = userData['course'],ci = userData['city'])
+    except KeyError as e:
+        return f"Missing key name {e}"
+
+user1 = {
+    "name": "swathi",
+    "course": "computers",
+    "city": "Jaipur"
+}
+user2 = {
+    "name": "swathi",
+    "course": "computers"
+}
+print(formstring(user1))
+print(formstring(user2))
