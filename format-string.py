@@ -9,14 +9,14 @@ print(string2)
 # key j exists in placeholder
 # but j is missing in format
 # so key error
-string3 = "{s}{c}{j}".format(s='swati',c='computers')
-print(string3)
+# string3 = "{s}{c}{j}".format(s='swati',c='computers')
+# print(string3)
 
 # placeholders hold keys.
 #to keys inside placeholders positional args are passed instaed of keyword args
 #so key error
-string4 = "{s}{c}{j}".format('swati','computers','Jaipur')
-print(string4)
+# string4 = "{s}{c}{j}".format('swati','computers','Jaipur')
+# print(string4)
 
 #key j in not in placeholder, so doesnt print
 string5 = "{s}{c}".format(j='Jaipur',s='swathi',c='computers')
@@ -32,3 +32,12 @@ print(string7)
 #saying use value at position 0 in format
 string8 = "{0}{c}".format('hello', c='world')
 print(string8)
+
+# 3.Exception Handling
+def formattingString(name,age,height,address):
+    try:
+        return "{n} {a} {h} {add}".format(n= name, a = age, h = hieght)
+    except KeyError as e:
+        return f"Error: {e}"
+print(formattingString("Abc", 21,5.9,"hsr Layout"))
+
