@@ -11,4 +11,14 @@ print(names * -1)
 #cant multiply sequence by non-int of type float
 print(names * 2.0)
 
-
+#3.Exception handling
+def listRepetition(li, repetitor):
+    try:
+        return li * repetitor
+    except TypeError as e:
+        return f"error: {e}"
+print(listRepetition([101,'swati'],3))
+print(listRepetition([101,'swati'],3.0))
+print(listRepetition([""],0))
+print(listRepetition([""],2))
+print(listRepetition(["","",""],2))
