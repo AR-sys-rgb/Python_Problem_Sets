@@ -22,3 +22,17 @@ print(listRepetition([101,'swati'],3.0))
 print(listRepetition([""],0))
 print(listRepetition([""],2))
 print(listRepetition(["","",""],2))
+
+#4.mini-project
+def listRepetitionProject(fruits,count):
+        if not isinstance(count, int):
+            return []
+        if count <= 0:
+            return []
+        else:
+            return fruits * count
+print(listRepetitionProject(['apple','banana'], 2))
+print(listRepetitionProject(['kiwi','orange'],"2.3"))
+print(listRepetitionProject(['papaya','plum'],-2))
+print(listRepetitionProject(['papaya','plum'],-2))
+print(listRepetitionProject(['papaya','plum'],True))
