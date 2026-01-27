@@ -75,3 +75,15 @@ try:
         print(f"cannot convert {value} to float")
 except ValueError:
     print(f"cannot convert {value} to int")
+
+#Mini-project
+def itemPrices(price):
+    for items in price:
+        try:
+            itemPrice = float(items)
+            print(f"added price: {itemPrice}")
+        except ValueError as e:
+            print(f"Invalid input: {e}.Please enter a valid number")
+
+price_list = input("enter 5 item prices : ").split()
+itemPrices(price_list)
