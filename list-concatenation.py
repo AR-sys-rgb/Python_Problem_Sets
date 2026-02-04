@@ -32,3 +32,13 @@ letters = ['a','g','c']
 digits = numbers + 2 + letters
 print(f"digits = {digits}")
 
+#exception handling
+def office(t1,t2,times):
+    try:
+        teams = t1 + t2 + times
+        return f"teams = {teams}"
+    except TypeError as e:
+        return f"Error : {e}"
+# print(office([],[],2))
+# print(office(["spirent"],["eflight"],[]))
+print(office([""," "],[" ", "  "], None))
