@@ -1,7 +1,9 @@
 #1basic use case
-fruits = ["apple","","bn","kiwi"]
-veggies = ["", "carrot", " ", "ladies finger"]
+morning_tasks = ["exercise", "study"]
+evening_tasks = ["work", "relax"]
 
-ration_list = fruits + veggies
-print(ration_list)
+day_tasks = morning_tasks + evening_tasks
+print(f"day_tasks = {day_tasks}")
+
+
 
