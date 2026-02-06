@@ -29,34 +29,29 @@ for n1 in zip([2,3,4]):
 
 #7.miniproject
 def zipFunction(names,age,address):
-    names_list = []
-    age_list = []
-    address_list =[]
     if not isinstance(names,Sequence):
         raise TypeError("names is not sequence")
     for name in names:
-        if all(ch.isalpha() or ch == " " or ch == "." for ch in name):
-            names_list.append(name)
-        else:
-            raise TypeError("names should be strings")
+        if not all(ch.isalpha() or ch == " " or ch == "." for ch in name):
+            raise TypeError(f"Invalid name: {name}")
+
     if not isinstance(age,Sequence):
         raise TypeError("age is not sequence")
     for num in age:
-        if all(ch.isdigit() for ch in num):
-            age_list.append(num)
-        else:
-            raise TypeError("age should be numbers")
+        if not all(ch.isdigit() for ch in num):
+            raise TypeError(f"Invalid age: {age}")
+
     if not isinstance(address, Sequence):
         raise TypeError("address is not sequence")
     else:
         for addr in address:
-            if isinstance(addr,str):
-                address_list.append(addr)
-    result = list(zip(names_list,age_list,address_list))
+            if not isinstance(addr,str):
+                raise TypeError(f"Invalid address: {addr}")
+    result = list(zip(names,age,address))
     print(result)
-person_names = input("Enter 3 names: ").split()
-person_age = input("Enter 3 numbers: ").split()
-person_address = input("Enter 3 pincodes: ").split()
+person_names = input("Enter 3 names: ").split(",")
+person_age = input("Enter 3 numbers: ").split(",")
+person_address = input("Enter 3 pincodes: ").split(",")
 zipFunction(names = person_names,age = person_age,address = person_address)
 
 
