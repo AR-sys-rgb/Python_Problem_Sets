@@ -17,13 +17,14 @@ person_names = ["swathi",""," "]
 votable_age = [18,23,None]
 text = "456fgfgf"
 person_votable = tuple(zip(person_names,votable_age,text))
-# print(person_votable)
+print(person_votable)
 
 #4.edge case,empty iterable returns empty
 for l1,l2 in zip([],[1,2]):
     print(l1,l2)
 
 #5.edge case
+#when you want to process each item seperately
 for n1 in zip([2,3,4]):
     print(n1)
 
@@ -47,6 +48,7 @@ def zipFunction(names,age,address):
         for addr in address:
             if not isinstance(addr,str):
                 raise TypeError(f"Invalid address: {addr}")
+    #when you want the combined result
     result = list(zip(names,age,address))
     print(result)
 person_names = input("Enter 3 names: ").split(",")

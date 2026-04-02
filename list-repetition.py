@@ -7,7 +7,7 @@ print(names * 2)
 #n <=0 means repeat elements 0 times
 names1 = [110,'swati']
 print(names1 * 0)
-print(names * -1)
+print(names1 * -1)
 #cant multiply sequence by non-int of type float
 print(names * 2.0)
 
